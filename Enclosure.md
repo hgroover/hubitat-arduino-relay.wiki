@@ -1,6 +1,6 @@
 # Printing the enclosure
 There are three parts to the enclosure:
-* [../../blob/master/enclosure.stl?format=raw](enclosure.stl) - this is basically a flat board you can screw the arduino Uno + Ethernet shield to along with the relay module board. Currently sized for a SainSmart 4-relay module. Use US #4 machine screws with corresponding hex nuts, 3/4 inch and 1-1/4 inch for the relay module and Arduino stack respectively.
+* [https://github.com/hgroover/hubitat-arduino-relay/blob/master/enclosure.stl?format=raw](enclosure.stl) - this is basically a flat board you can screw the arduino Uno + Ethernet shield to along with the relay module board. Currently sized for a SainSmart 4-relay module. Use US #4 machine screws with corresponding hex nuts, 3/4 inch and 1-1/4 inch for the relay module and Arduino stack respectively.
 * enclosure-top.stl - this is the top shell. It is secured to the "enclosure" (flat board) using the retainer clip and one of the screws protruding from the bottom. On the top it provides a hole through which a zip-tie can be threaded to hang the unit (more on hanging vs. mounting below)
 * retainer-clip.stl - this is a retainer clip which holds the top and bottom together.
 
