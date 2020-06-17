@@ -21,5 +21,7 @@ The top "box" part will take the longest to print (6-9 hours). If you have probl
 3. Connect Ethernet to the Ethernet shield.
 4. Plug the USB cable into the USB power supply and plug in the USB power supply
 
+![Overview of installation](https://github.com/hgroover/hubitat-arduino-relay/wiki/blob/master/arduino-relay-overview.jpg?raw=true)
+
 # Testing
 To test, use the Qt RelayControlTest application. A momentary push (either 250ms or 500ms) should act the same as a press on the garage door wall button.
