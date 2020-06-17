@@ -4,3 +4,4 @@ It is meant to work on the least-common-denominator (read: cheapest) hardware.
 
 * [Hardware](Hardware)
 * [Initial setup](Initial-setup)
+
