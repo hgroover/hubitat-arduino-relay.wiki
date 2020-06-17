@@ -15,13 +15,16 @@ The top "box" part will take the longest to print (6-9 hours). If you have probl
 4. Put the smaller hole in the retainer clip over the bottom of the 1-1/4 inch #4 machine screw protruding through the bottom, and slide the top of the retainer clip over the top of the enclosure lid. Secure the retainer clip at the bottom using a hex nut. There should be room to insert a long shaft small philips screwdriver through the top of the retainer clip over the corresponding hole in the top of the box. Do not over-tighten.
 5. Put a large blob of hot glue over each hex nut on the bottom. These will be subject to a lot of vibration as the garage door opener is operated repeatedly.
 
-# Installation
+# Installation of assembled unit
 1. Connect relay wires to the switch points on the garage door opener.  Do not connect to any 24V terminal (which is only used to supply power to the wall switch or beam sensor).
 2. Connect the USB-B connector to the Arduino board.
 3. Connect Ethernet to the Ethernet shield.
 4. Plug the USB cable into the USB power supply and plug in the USB power supply
+5. Thread a long (12" plus) ziptie through the top hole in the retaining clip and the corresponding hole in the top of the box. It can exit through the large visibility slot for viewing status LEDs.
 
-![Overview of installation](https://github.com/hgroover/hubitat-arduino-relay/wiki/blob/master/arduino-relay-overview.jpg?raw=true)
+Mounting by hanging from a ziptie seems to be a good way to isolate the unit from the shock of repeated vibration from a chain-drive garage door opener.
+
+![Overview of installation](https://github.com/hgroover/hubitat-arduino-relay/raw/master/wiki/arduino-relay-overview.jpg?raw=true)
 
 # Testing
 To test, use the Qt RelayControlTest application. A momentary push (either 250ms or 500ms) should act the same as a press on the garage door wall button.
